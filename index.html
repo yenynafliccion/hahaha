@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+        <h1>Brickfire Pizza</h1>
+       
+        </div>
+        
+        <div class="packages">
+            <p>Select a package for your order</p>
+            <select id="txt_package" class="select">
+                <option value="">"PACKAGE OPTIONS"</option>
+
+                <option value="p1">PACKAGE 1 - FAMILY FEAST(P999)</option>
+                <option value="p2">PACKAGE 2 - PARTY BLAZE(P2999)</option>
+                <option value="p3">PACKAGE 3 - LARGE FLAME COMBO(P399)</option>
+   
+            </select> 
+            <button onclick="display()">SHOW PACKAGE</button>
+        
+    <h1 id="z0"></h1>
+    <h2 id="z1"></h2>
+    <h2 id="z2"></h2>
+    <h2 id="z3"></h2>    
+    </div> 
+    </div>
+    <div class="footer">
+        <p>THANK YOU FOR CHOOSING BRICKFIRE PIZZA!</p>
+    </div>
+  
+    <script>
+        function display(){
+            let selectedPackage=document.getElementById("txt_package").value;
+        
+        switch (selectedPackage) {
+                case "p1":
+                    document.getElementById("z0").innerText="PACKAGE 1";
+                    document.getElementById("z1").innerText="--2 Medium Signature Pizzas--";
+                    document.getElementById("z2").innerText="--1 Large Salad--";
+                    document.getElementById("z3").innerText="--1.5L Drink--";
+                break;
+
+                case "p2":
+                    document.getElementById("z0").innerText="PACKAGE 2";
+                    document.getElementById("z1").innerText="--4 Large Pizzas--";
+                    document.getElementById("z2").innerText="--2 Appetizers--";
+                    document.getElementById("z3").innerText="--2.5L Drink--";
+                break;
+                
+                case "p3":
+                    document.getElementById("z0").innerText="PACKAGE 3";
+                    document.getElementById("z1").innerText="--1 Personal Pizza--";
+                    document.getElementById("z2").innerText="--Side salad or drink--";
+                    document.getElementById("z3").innerText="--Free Brownie--";
+                break;
+                
+            }
+        }
+    </script>
+    
+</body>
+</html>
